@@ -1036,7 +1036,7 @@ sub invokeRsync($$) {
     @verbosity = ('--verbose', '--verbose');
   }
   return command($gConfig{'cmd_rsync'}, @verbosity, '--archive',
-  '--copy-unsafe-links', '--cvs-exclude', '--include=*.so', $src, $dest);
+  '--copy-unsafe-links', '--include=*.so', $src, $dest);
 }
 
 # isFormatReadOnly($format)
